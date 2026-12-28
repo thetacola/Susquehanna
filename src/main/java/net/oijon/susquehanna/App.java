@@ -12,7 +12,6 @@ import javafx.stage.Stage;
 import javafx.stage.WindowEvent;
 import net.oijon.oling.LegacyParser;
 import net.oijon.oling.datatypes.language.Language;
-import net.oijon.oling.datatypes.phonology.table.PhonoSystem;
 import net.oijon.olog.Log;
 import net.oijon.susquehanna.gui.Navbox;
 import net.oijon.susquehanna.gui.resources.Backgrounds;
@@ -54,16 +53,12 @@ import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.Collections;
-import java.util.HashMap;
 import java.util.Iterator;
 import java.util.List;
 import java.util.Locale;
 import java.util.NoSuchElementException;
 import java.util.Properties;
 import java.util.stream.Stream;
-
-import javax.xml.parsers.ParserConfigurationException;
-import javax.xml.transform.TransformerException;
 
 import org.codehaus.plexus.util.FileUtils;
 
