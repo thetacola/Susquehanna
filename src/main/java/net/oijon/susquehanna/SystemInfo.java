@@ -38,7 +38,7 @@ public final class SystemInfo {
      * @return The version number of this program
      */
     public static String susquehannaVerNum() {
-    	return "0.3.1";
+    	return "0.3.2";
     }
     
     /**
@@ -47,7 +47,7 @@ public final class SystemInfo {
      * @return The human-friendly name of the version
      */
     public static String susquehannaVerName() {
-    	return "Emmons";
+    	return "Oneonta";
     }
     
     /**
@@ -65,7 +65,7 @@ public final class SystemInfo {
      */
     public static String buildName() {
     	if (isSnapshot()) {
-    		return "26w35a";
+    		return "26w52a";
     	} else {
     		return susquehannaVerName() + ", " + susquehannaVerNum();
     	}
